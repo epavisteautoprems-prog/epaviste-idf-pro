@@ -1027,6 +1027,27 @@ const CITY_LONG: Record<
       { author: "Mariam H.", city: "Rosny-sous-Bois", date: "17 oct. 2024", text: "Très bon accompagnement." },
     ],
   },
+  "neuilly-plaisance": {
+    defaultPostal: "93360",
+    roads: ["A86 (via Rosny-sous-Bois)", "A4 (via Nogent-sur-Marne)", "RER A (gare de Neuilly-Plaisance)", "Bords de Marne"],
+    longDescription:
+      "Neuilly-Plaisance, c'est chez nous : notre adresse est au 21 rue du Commandant Raynald. Nous y intervenons donc avec les délais les plus courts, que l'épave soit sur le plateau d'Avron, dans une rue pavillonnaire du centre, dans une résidence près de la gare RER A ou en bord de Marne. Nous couvrons aussi les communes voisines : Rosny-sous-Bois, Neuilly-sur-Marne, Noisy-le-Grand, Villemomble, Gagny et Le Perreux-sur-Marne. Pour une épave dans un jardin ou une allée de pavillon, l'accès est en général simple ; dans une résidence, pensez au badge et à la hauteur libre du parking.",
+    specificFAQs: [
+      {
+        question: "Avez-vous une adresse à Neuilly-Plaisance ?",
+        answer: "Oui, au 21 rue du Commandant Raynald, 93360 Neuilly-Plaisance. C'est pourquoi nos délais sont les plus courts sur la commune et les villes voisines.",
+      },
+      {
+        question: "Intervenez-vous sur le plateau d'Avron ?",
+        answer: "Oui, dans les rues pavillonnaires comme dans les résidences. Indiquez-nous l'accès (allée, portail, parking) pour venir avec le bon matériel.",
+      },
+      {
+        question: "Couvrez-vous les villes autour de Neuilly-Plaisance ?",
+        answer: "Oui : Rosny-sous-Bois, Neuilly-sur-Marne, Noisy-le-Grand, Villemomble, Gagny, Le Perreux-sur-Marne et toute l'Île-de-France.",
+      },
+    ],
+    testimonials: [],
+  },
   "noisy-le-sec": {
     defaultPostal: "93130",
     roads: ["A3", "N3", "D115", "Boulevard Michelet"],

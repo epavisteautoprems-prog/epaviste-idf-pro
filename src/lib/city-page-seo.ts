@@ -516,6 +516,12 @@ export const CITY_PAGE_SEO: Record<string, CityPageSeo> = {
       "Épaviste Rosny-sous-Bois 93 ✓ Enlèvement gratuit ✓ Rachat ✓ VHU agréé ✓ Intervention rapide et devis gratuit.",
     pageH1: "Épaviste Rosny-sous-Bois (93) | Enlèvement Épave Gratuit",
   },
+  "neuilly-plaisance": {
+    metaTitle: "Épaviste Neuilly-Plaisance (93) | Enlèvement d'épave gratuit, rachat",
+    metaDescription:
+      "Épaviste à Neuilly-Plaisance (93360) : notre adresse locale. Enlèvement d'épave gratuit, rachat, certificat de destruction. Intervention rapide 7j/7.",
+    pageH1: "Épaviste à Neuilly-Plaisance (93) | Enlèvement d'épave gratuit",
+  },
   "noisy-le-sec": {
     metaTitle:
       "Épaviste Noisy-le-Sec | Enlèvement & Rachat Épave Gratuit 24h/24 – Seine-Saint-Denis (93)",

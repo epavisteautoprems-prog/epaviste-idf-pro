@@ -6,7 +6,7 @@ import {
   SERVICE_PAGES,
   SITE_CONFIG,
 } from "@/lib/constants";
-import { getIndexablePostSlugs } from "@/lib/blog";
+import { getIndexablePostSlugs, getPostBySlug } from "@/lib/blog";
 
 const base = SITE_CONFIG.url.replace(/\/$/, "");
 
@@ -64,9 +64,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   });
 
   for (const slug of getIndexablePostSlugs()) {
+    const post = getPostBySlug(slug);
     entries.push({
       url: `${base}/blog/${slug}`,
-      lastModified: now,
+      lastModified: new Date(post?.updatedAt ?? post?.publishedAt ?? now),
       changeFrequency: "weekly",
       priority: 0.75,
     });

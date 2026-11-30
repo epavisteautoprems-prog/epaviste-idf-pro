@@ -713,6 +713,15 @@ export const CITIES: CitySummary[] = [
     neighborhoods: ["Centre", "Bois Perrier", "Justice", "Boutours", "Rosny 2"],
   },
   {
+    name: "Neuilly-Plaisance",
+    slug: "neuilly-plaisance",
+    dept: "93",
+    population: 21_000,
+    description:
+      "Neuilly-Plaisance : notre adresse locale. Enlèvement d'épave gratuit, rachat et certificat de destruction avec les délais les plus courts du secteur.",
+    neighborhoods: ["Centre-ville", "Plateau d'Avron", "Bords de Marne", "Quartier de la gare"],
+  },
+  {
     name: "Noisy-le-Sec",
     slug: "noisy-le-sec",
     dept: "93",
@@ -1034,6 +1043,7 @@ export const CITY_ROUTES = [
   "/epaviste-bobigny",
   "/epaviste-drancy",
   "/epaviste-rosny-sous-bois",
+  "/epaviste-neuilly-plaisance",
   "/epaviste-noisy-le-sec",
   "/epaviste-maisons-alfort",
   "/epaviste-alfortville",
