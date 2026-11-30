@@ -79,7 +79,7 @@ Ajoutés en tête de `content-plan.md` pour la tâche « Articles blog SEO ».
 
 ## Pages optimisées cette semaine
 
-- `/` — title « Épaviste Île-de-France · Enlèvement gratuit | Épaviste IDF » (58 car., contre ~103) ; meta description (147 car.) avec horaires réels et appel à l'action. Cibles : épaviste, épaviste autour de moi.
+- `/` — title « Épaviste Île-de-France · Enlèvement gratuit » (43 car., contre 88) ; meta description (147 car.) avec horaires réels et appel à l'action. Cibles : épaviste, épaviste autour de moi.
 - `/enlevement-epave-gratuit` — title « Épaviste gratuit IDF : enlèvement d'épave gratuit » (49 car.) ; meta description (155 car.) ; H1 « Enlèvement d'épave gratuit en Île-de-France | Épaviste 7j/7 » (le « 24h/24 » contredisait les horaires) ; **ajout d'un bouton d'appel et d'un lien devis dans l'en-tête**, absents jusqu'ici. Cibles : épaviste gratuit, enlèvement épave gratuit.
 - `/rachat-epave` — title « Rachat d'épave voiture en Île-de-France | Épaviste IDF » (54 car.) ; meta description (152 car.) ; H1 « Rachat d'épave voiture en Île-de-France | Estimation gratuite » ; **ajout d'un bouton « Faire estimer mon épave : [numéro] » et d'un lien devis dans l'en-tête**. Cible : rachat d'épave voiture (1 900/mois, +18 %).
 - `/epaviste-paris` — title « Épaviste Paris · Enlèvement d'épave gratuit | Épaviste IDF » (58 car.) ; meta description (154 car.) ; « 24h/24 » retiré du H1. Cible : épaviste paris (590/mois, +32 %).
