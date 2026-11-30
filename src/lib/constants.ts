@@ -4,8 +4,8 @@ export const SITE_CONFIG = {
   name: "Épaviste IDF",
   /** Nom affiché dans les données structurées Schema.org */
   schemaBrandName: "Épaviste IDF Pro",
-  phone: "07 56 84 25 87",
-  phoneHref: "tel:+33756842587",
+  phone: "01 89 70 15 91",
+  phoneHref: "tel:+33189701591",
   email: "contact@epaviste-idf-pro.fr",
   url: "https://epaviste-idf-pro.fr",
   address: "21 rue du Commandant Raynald, 93360 Neuilly-Plaisance",
