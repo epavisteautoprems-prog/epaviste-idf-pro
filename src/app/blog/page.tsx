@@ -4,34 +4,19 @@ import { getAllPostsSorted } from "@/lib/blog";
 import { ArticleCard } from "@/components/blog/ArticleCard";
 import { SITE_CONFIG } from "@/lib/constants";
 
-const deptSilos = [
-  { label: "Paris (75)", href: "/blog/epave-sous-sol-75" },
-  { label: "Seine-et-Marne (77)", href: "/blog/epave-sans-carte-grise-77" },
-  { label: "Yvelines (78)", href: "/blog/epave-weekend-78" },
-  { label: "Essonne (91)", href: "/blog/epave-utilitaire-91" },
-  { label: "Hauts-de-Seine (92)", href: "/blog/epave-sous-sol-92" },
-  { label: "Seine-Saint-Denis (93)", href: "/blog/epave-accidentee-93" },
-  { label: "Val-de-Marne (94)", href: "/blog/epave-sans-cle-94" },
-  { label: "Val-d'Oise (95)", href: "/blog/epave-sans-batterie-95" },
-];
-
-const intentSilos = [
-  { label: "Info documents 75", href: "/blog/epave-documents-75" },
-  { label: "Comparatif 75", href: "/blog/enlevement-vs-rachat-75" },
-  { label: "Info documents 77", href: "/blog/epave-documents-77" },
-  { label: "Comparatif 77", href: "/blog/enlevement-vs-rachat-77" },
-  { label: "Info documents 78", href: "/blog/epave-documents-78" },
-  { label: "Comparatif 78", href: "/blog/enlevement-vs-rachat-78" },
-  { label: "Info documents 91", href: "/blog/epave-documents-91" },
-  { label: "Comparatif 91", href: "/blog/enlevement-vs-rachat-91" },
-  { label: "Info documents 92", href: "/blog/epave-documents-92" },
-  { label: "Comparatif 92", href: "/blog/enlevement-vs-rachat-92" },
-  { label: "Info documents 93", href: "/blog/epave-documents-93" },
-  { label: "Comparatif 93", href: "/blog/enlevement-vs-rachat-93" },
-  { label: "Info documents 94", href: "/blog/epave-documents-94" },
-  { label: "Comparatif 94", href: "/blog/enlevement-vs-rachat-94" },
-  { label: "Info documents 95", href: "/blog/epave-documents-95" },
-  { label: "Comparatif 95", href: "/blog/enlevement-vs-rachat-95" },
+const essentials = [
+  { label: "Épave sans carte grise", href: "/blog/epave-sans-carte-grise" },
+  { label: "Documents à préparer", href: "/blog/demarches-administratives-cession-epave" },
+  { label: "Enlèvement gratuit ou rachat ?", href: "/blog/enlevement-gratuit-ou-rachat-epave" },
+  { label: "Épave en parking souterrain", href: "/blog/epave-parking-sous-sol-comment-faire" },
+  { label: "Enlèvement en urgence / week-end", href: "/blog/enlevement-epave-urgence-24h-idf" },
+  { label: "Épave sans clés ou sans batterie", href: "/blog/epave-sans-cle" },
+  { label: "Certificat de non-gage", href: "/blog/certificat-non-gage-epave-idf" },
+  { label: "Certificat de destruction", href: "/blog/certificat-destruction-vhu" },
+  { label: "Voiture accidentée", href: "/blog/vendre-voiture-accidentee-idf" },
+  { label: "Utilitaire de société", href: "/blog/rachat-epave-utilitaire-societe-idf" },
+  { label: "Succession / proche décédé", href: "/blog/epave-suite-succession-demarches" },
+  { label: "Sans contrôle technique", href: "/blog/epave-sans-controle-technique-que-faire" },
 ];
 
 export const metadata: Metadata = {
@@ -48,37 +33,20 @@ export default function BlogIndexPage() {
     <div className="mx-auto max-w-6xl px-4 py-14">
       <h1 className="text-4xl font-black text-primary">Blog épaviste IDF</h1>
       <p className="mt-4 max-w-2xl text-lg text-neutral-600">
-        Guides rédigés par nos experts pour vendre, faire enlever ou détruire
+        Guides rédigés par notre équipe pour vendre, faire enlever ou détruire
         légalement votre véhicule hors d’usage.
       </p>
       <section className="mt-8 rounded-2xl border border-neutral-200 bg-neutral-50 p-6">
-        <h2 className="text-xl font-bold text-primary">Silo SEO par département</h2>
+        <h2 className="text-xl font-bold text-primary">Les guides essentiels</h2>
         <p className="mt-2 text-sm text-neutral-600">
-          Requêtes longue traîne locales : un guide dédié par département pour capter des recherches moins concurrentielles.
+          Les réponses aux questions qu’on nous pose le plus souvent avant un enlèvement d’épave.
         </p>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {deptSilos.map((item) => (
+        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {essentials.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               className="rounded-lg border border-neutral-200 bg-white px-4 py-3 text-sm font-semibold text-primary transition hover:border-secondary hover:bg-neutral-100"
-            >
-              {item.label}
-            </Link>
-          ))}
-        </div>
-      </section>
-      <section className="mt-6 rounded-2xl border border-neutral-200 bg-white p-6">
-        <h2 className="text-xl font-bold text-primary">Silo SEO par intention</h2>
-        <p className="mt-2 text-sm text-neutral-600">
-          Guides informationnels et comparatifs pour capter des recherches longue traine a faible concurrence.
-        </p>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {intentSilos.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="rounded-lg border border-neutral-200 bg-neutral-50 px-4 py-3 text-sm font-semibold text-primary transition hover:border-secondary hover:bg-neutral-100"
             >
               {item.label}
             </Link>
