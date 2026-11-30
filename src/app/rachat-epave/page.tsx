@@ -10,6 +10,7 @@ import { FAQSchema } from "@/components/seo/FAQSchema";
 import { ServiceFaqBlock } from "@/components/seo/ServiceFaqBlock";
 import { RachatEpaveLongForm } from "@/content/seo/ServiceLongForm";
 import { FAQ_RACHAT_EPAVE } from "@/content/seo/serviceFaqs";
+import { PhoneIcon } from "@/components/ui/Icons";
 
 const path = "/rachat-epave";
 
@@ -54,7 +55,7 @@ export default function Page() {
               href={SITE_CONFIG.phoneHref}
               className="inline-flex items-center justify-center gap-2 rounded-full bg-secondary px-6 py-3 text-base font-bold text-white shadow-md transition hover:bg-secondary-dark"
             >
-              <span aria-hidden>📞</span>
+              <PhoneIcon size={18} />
               <span>Faire estimer mon épave : {SITE_CONFIG.phone}</span>
             </a>
             <a

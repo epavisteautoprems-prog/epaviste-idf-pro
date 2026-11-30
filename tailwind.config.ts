@@ -28,8 +28,8 @@ const config: Config = {
           light: "#2E6B9A",
         },
         secondary: {
-          DEFAULT: "#F39C12",
-          dark: "#E67E00",
+          DEFAULT: "#D9650B",
+          dark: "#B8540A",
           light: "#F5B942",
         },
         accent: {

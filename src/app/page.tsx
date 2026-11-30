@@ -3,6 +3,7 @@ import { HeroSection } from "@/components/home/HeroSection";
 import { TrustBar } from "@/components/home/TrustBar";
 import { QuoteForm } from "@/components/home/QuoteForm";
 import { ServicesGrid } from "@/components/home/ServicesGrid";
+import { Realisations } from "@/components/home/Realisations";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { StatsSection } from "@/components/home/StatsSection";
 import { FaqSection } from "@/components/home/FaqSection";
@@ -44,7 +45,7 @@ export async function generateMetadata(): Promise<Metadata> {
     "Épaviste en Île-de-France : enlèvement d’épave gratuit ou rachat, certificat de destruction remis, 7j/7 de 7h à 22h. Appelez pour fixer le passage.";
   const url = SITE_CONFIG.url;
   const ogImage =
-    "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1200&h=630&fit=crop&q=80";
+    "https://epaviste-idf-pro.fr/realisations/enlevement-golf-gti-accidentee.webp";
   return {
     title,
     description,
@@ -76,6 +77,7 @@ export default function HomePage() {
       <TrustBar />
       <QuoteForm />
       <ServicesGrid />
+      <Realisations />
       <HowItWorks />
       <HomeSeoArticle />
       <StatsSection />

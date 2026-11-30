@@ -9,6 +9,7 @@ import {
   SITE_CONFIG,
 } from "@/lib/constants";
 import { cn } from "@/lib/cn";
+import { PhoneIcon, TruckIcon } from "@/components/ui/Icons";
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -28,9 +29,14 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-neutral-200 bg-white/95 shadow-sm backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
-        <Link href="/" className="flex flex-col leading-tight">
-          <span className="text-2xl font-bold text-primary">{SITE_CONFIG.name}</span>
-          <span className="text-xs font-medium text-secondary">Île-de-France</span>
+        <Link href="/" className="flex items-center gap-2.5 leading-tight" aria-label={`${SITE_CONFIG.name} — accueil`}>
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-primary text-white">
+            <TruckIcon size={22} />
+          </span>
+          <span className="flex flex-col">
+            <span className="text-xl font-bold text-primary">{SITE_CONFIG.schemaBrandName}</span>
+            <span className="text-xs font-medium text-neutral-600">Épaviste agréé · Île-de-France</span>
+          </span>
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex" aria-label="Principale">
@@ -98,9 +104,10 @@ export function Header() {
         <div className="hidden md:block">
           <a
             href={SITE_CONFIG.phoneHref}
-            className="rounded-full bg-secondary px-4 py-2 text-sm font-bold text-white shadow hover:bg-secondary-dark"
+            className="inline-flex items-center gap-2 rounded-full bg-secondary px-4 py-2.5 text-sm font-bold text-white shadow hover:bg-secondary-dark"
           >
-            📞 Appeler
+            <PhoneIcon size={16} />
+            <span className="whitespace-nowrap">{SITE_CONFIG.phone}</span>
           </a>
         </div>
 
@@ -197,7 +204,7 @@ export function Header() {
             className="mt-4 rounded-full bg-secondary py-3 text-center font-bold text-white"
             onClick={() => setOpen(false)}
           >
-            📞 Appeler
+            Appeler le {SITE_CONFIG.phone}
           </a>
         </nav>
       </div>

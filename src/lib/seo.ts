@@ -3,7 +3,7 @@ import type { ArticleData, CitySummary, DeptSummary } from "@/types";
 import { SITE_CONFIG } from "@/lib/constants";
 
 const defaultOgImage =
-  "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1200&h=630&fit=crop&q=80";
+  "https://epaviste-idf-pro.fr/realisations/enlevement-golf-gti-accidentee.webp";
 
 function absoluteUrl(path = "/"): string {
   if (path.startsWith("http")) return path;

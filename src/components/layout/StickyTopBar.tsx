@@ -19,18 +19,18 @@ export function StickyTopBar() {
   if (!visible) return null;
 
   return (
-    <div className="relative z-[60] bg-primary py-2 text-center text-xs text-white sm:text-sm">
+    <div className="relative z-[60] hidden bg-primary md:block py-2 text-center text-xs text-white sm:text-sm">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-1 px-4 sm:flex-row sm:flex-wrap sm:gap-4">
         <a
           href={SITE_CONFIG.phoneHref}
           className="font-semibold underline-offset-2 hover:underline"
         >
-          📞 {SITE_CONFIG.phone}
+          {SITE_CONFIG.phone}
         </a>
         <span className="hidden sm:inline">|</span>
-        <span>⚡ Réponse sous 30 min</span>
+        <span>Réponse sous 30 min</span>
         <span className="hidden sm:inline">|</span>
-        <span>🕐 7j/7 de 7h à 22h</span>
+        <span>7j/7 de 7 h à 22 h</span>
         <button
           type="button"
           aria-label="Fermer la barre"

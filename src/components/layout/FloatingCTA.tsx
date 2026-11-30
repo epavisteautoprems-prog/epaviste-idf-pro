@@ -1,28 +1,33 @@
-"use client";
-
+import Link from "next/link";
 import { SITE_CONFIG } from "@/lib/constants";
+import { PhoneIcon } from "@/components/ui/Icons";
 
+/** Mobile : barre d'appel fixe en bas d'écran. Ordinateur : bouton d'appel discret en bas à droite. */
 export function FloatingCTA() {
   return (
-    <a
-      href={SITE_CONFIG.phoneHref}
-      className="fixed bottom-6 right-6 z-50 flex h-16 w-16 animate-pulse-cta items-center justify-center rounded-full bg-secondary text-white shadow-xl ring-4 ring-secondary/40 ring-offset-2 ring-offset-white md:hidden"
-      aria-label={`Appeler ${SITE_CONFIG.phone}`}
-    >
-      <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-secondary/50 opacity-40" />
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 24 24"
-        fill="currentColor"
-        className="relative z-10 h-7 w-7"
-        aria-hidden
+    <>
+      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-neutral-200 bg-white/95 backdrop-blur md:hidden">
+        <div className="flex items-center gap-2 px-3 py-2.5" style={{ paddingBottom: "max(0.625rem, env(safe-area-inset-bottom))" }}>
+          <a
+            href={SITE_CONFIG.phoneHref}
+            className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-secondary px-4 py-3 text-base font-bold text-white shadow-sm"
+          >
+            <PhoneIcon size={18} />
+            <span className="whitespace-nowrap">Appeler · {SITE_CONFIG.phone}</span>
+          </a>
+          <Link href="/#devis" className="rounded-xl border border-neutral-300 px-3 py-3 text-sm font-semibold text-primary">
+            Devis
+          </Link>
+        </div>
+      </div>
+      <a
+        href={SITE_CONFIG.phoneHref}
+        aria-label={`Appeler ${SITE_CONFIG.phone}`}
+        className="fixed bottom-8 right-8 z-50 hidden items-center gap-2 rounded-full bg-secondary px-5 py-3 text-sm font-bold text-white shadow-xl ring-4 ring-white transition hover:bg-secondary-dark md:flex"
       >
-        <path
-          fillRule="evenodd"
-          d="M1.5 4.5a3 3 0 013-3h1.372c.86 0 1.61.586 1.819 1.42l1.105 4.423a1.875 1.875 0 01-.694 1.955l-1.293.97c-.135.101-.164.249-.126.352a11.285 11.285 0 006.697 6.697c.103.038.25.009.352-.126l.97-1.293a1.875 1.875 0 011.955-.694l4.423 1.105c.834.209 1.42.959 1.42 1.82V19.5a3 3 0 01-3 3h-2.25C8.552 22.5 1.5 15.448 1.5 6.75V4.5z"
-          clipRule="evenodd"
-        />
-      </svg>
-    </a>
+        <PhoneIcon size={18} />
+        <span className="whitespace-nowrap">{SITE_CONFIG.phone}</span>
+      </a>
+    </>
   );
 }

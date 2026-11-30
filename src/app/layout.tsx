@@ -54,9 +54,9 @@ export const metadata: Metadata = {
     description: SITE_CONFIG.description,
     images: [
       {
-        url: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1200&h=630&fit=crop&q=80",
-        width: 1200,
-        height: 630,
+        url: "https://epaviste-idf-pro.fr/realisations/enlevement-golf-gti-accidentee.webp",
+        width: 1242,
+        height: 922,
         alt: SITE_CONFIG.name,
       },
     ],
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     title: SITE_CONFIG.name,
     description: SITE_CONFIG.description,
     images: [
-      "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1200&h=630&fit=crop&q=80",
+      "https://epaviste-idf-pro.fr/realisations/enlevement-golf-gti-accidentee.webp",
     ],
   },
   robots: { index: true, follow: true },
@@ -96,7 +96,7 @@ export default function RootLayout({
         <StickyTopBar />
         <Header />
         <WebVitalsTracker />
-        <main id="main-content">{children}</main>
+        <main id="main-content" className="pb-20 md:pb-0">{children}</main>
         <Footer />
         <FloatingCTA />
         <CallAnalytics />

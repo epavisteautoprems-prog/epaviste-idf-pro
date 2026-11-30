@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SITE_CONFIG } from "@/lib/constants";
+import { ChevronDownIcon } from "@/components/ui/Icons";
 
 /**
  * Bloc éditorial SEO principal — mots-clés : épaviste île-de-france,
@@ -41,6 +42,12 @@ export function HomeSeoArticle() {
             pécuniaire.
           </p>
 
+          <details className="group not-prose">
+            <summary className="inline-flex cursor-pointer items-center gap-1 font-semibold text-primary">
+              Lire le guide complet
+              <ChevronDownIcon size={18} className="transition group-open:rotate-180" />
+            </summary>
+            <div className="prose prose-lg prose-neutral mt-6 max-w-none text-neutral-700">
           <h3 className="text-xl font-bold text-primary">
             Pourquoi l’enlèvement épave gratuit IDF est une réponse courante
           </h3>
@@ -264,6 +271,8 @@ export function HomeSeoArticle() {
             qu’en Île-de-France, un projet d’enlèvement doit être réglé vite et
             proprement, sans friction inutile.
           </p>
+            </div>
+          </details>
         </div>
       </div>
     </section>

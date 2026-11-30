@@ -1,4 +1,7 @@
 import Link from "next/link";
+import Image from "next/image";
+import { PhoneIcon } from "@/components/ui/Icons";
+import { cityImage } from "@/lib/realisations";
 import type { GeoCityData } from "@/types";
 import { CITIES, SITE_CONFIG, SERVICE_PAGES } from "@/lib/constants";
 import { getCityPageSeo } from "@/lib/city-page-seo";
@@ -98,6 +101,7 @@ export function VillePageTemplate({ city }: { city: GeoCityData }) {
     { name: city.name, path: `/epaviste-${city.slug}` },
   ];
   const cityCases = buildCityCases(city).slice(0, 3);
+  const heroImg = cityImage(city.slug);
   const documentLinks = buildDocumentsLinks(city);
 
   return (
@@ -105,8 +109,9 @@ export function VillePageTemplate({ city }: { city: GeoCityData }) {
       <BreadcrumbSchema items={crumbs} />
       <FAQSchema faqs={city.specificFAQs} />
 
-      <section className="min-h-[55vh] bg-primary py-16 text-white">
-        <div className="mx-auto max-w-5xl px-4">
+      <section className="bg-gradient-to-br from-[#0D2136] via-[#123049] to-primary py-12 text-white md:py-16">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 md:grid-cols-[1.15fr_1fr]">
+          <div>
           <nav className="text-sm text-white/70">
             <Link href="/" className="hover:text-white">
               Accueil
@@ -125,7 +130,8 @@ export function VillePageTemplate({ city }: { city: GeoCityData }) {
               href={SITE_CONFIG.phoneHref}
               className="inline-flex items-center justify-center rounded-xl bg-secondary px-8 py-4 text-lg font-bold shadow-lg hover:bg-secondary-dark"
             >
-              📞 {SITE_CONFIG.phone}
+              <PhoneIcon size={20} className="mr-2" />
+              <span className="whitespace-nowrap">{SITE_CONFIG.phone}</span>
             </a>
             <Link
               href="#devis"
@@ -141,6 +147,24 @@ export function VillePageTemplate({ city }: { city: GeoCityData }) {
             </a>{" "}
             pour un enlèvement rapide dans {city.name} et secteurs voisins.
           </p>
+          </div>
+          <div className="relative">
+            <div className="relative aspect-[3/2] overflow-hidden rounded-3xl shadow-2xl ring-1 ring-white/15">
+              <Image
+                src={heroImg.src}
+                alt={heroImg.real ? heroImg.alt : `Enlèvement d’épave à ${city.name} par dépanneuse plateau`}
+                fill
+                priority
+                sizes="(min-width: 768px) 45vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+            {heroImg.real ? (
+              <p className="absolute bottom-3 left-3 rounded-full bg-black/60 px-3 py-1 text-xs font-medium backdrop-blur">
+                Photo réelle d’un de nos enlèvements
+              </p>
+            ) : null}
+          </div>
         </div>
       </section>
 
@@ -251,7 +275,7 @@ export function VillePageTemplate({ city }: { city: GeoCityData }) {
               href={SITE_CONFIG.phoneHref}
               className="rounded-xl bg-secondary px-6 py-3 font-bold text-white hover:bg-secondary-dark"
             >
-              📞 Appeler {SITE_CONFIG.phone}
+              <PhoneIcon size={18} className="mr-1.5 inline -mt-0.5" />Appeler le <span className="whitespace-nowrap">{SITE_CONFIG.phone}</span>
             </a>
             <Link
               href="#devis"
@@ -278,7 +302,7 @@ export function VillePageTemplate({ city }: { city: GeoCityData }) {
             href={SITE_CONFIG.phoneHref}
             className="rounded-xl bg-white px-6 py-3 font-black text-secondary hover:bg-neutral-100"
           >
-            📞 Urgence : {SITE_CONFIG.phone}
+            <PhoneIcon size={18} className="mr-1.5 inline -mt-0.5" />Urgence : <span className="whitespace-nowrap">{SITE_CONFIG.phone}</span>
           </a>
         </div>
       </section>

@@ -1,74 +1,79 @@
 import Image from "next/image";
 import Link from "next/link";
 import { SITE_CONFIG } from "@/lib/constants";
-import { SocialProof } from "@/components/ui/SocialProof";
-
-const HERO_SRC =
-  "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1920&q=80";
+import { AwardIcon, CheckIcon, ClockIcon, EuroIcon, PhoneIcon } from "@/components/ui/Icons";
 
 export function HeroSection() {
   return (
-    <section className="relative flex min-h-screen flex-col justify-center overflow-hidden bg-[#0D2136]">
-      <Image
-        src={HERO_SRC}
-        alt="Épaviste — enlèvement véhicule Île-de-France"
-        fill
-        priority
-        fetchPriority="high"
-        className="object-cover object-center"
-        sizes="100vw"
-      />
-      <div
-        className="absolute inset-0 bg-gradient-to-b from-[#0D2136]/95 via-[#0D2136]/85 to-[#0D2136]/95"
-        aria-hidden
-      />
+    <section className="relative overflow-hidden bg-gradient-to-br from-[#0D2136] via-[#123049] to-primary text-white">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pb-14 pt-10 md:grid-cols-[1.1fr_1fr] md:pb-20 md:pt-16">
+        <div>
+          <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold ring-1 ring-white/15 md:text-sm">
+            <span className="h-2 w-2 rounded-full bg-accent-light" aria-hidden />
+            Enlèvement gratuit · Agréé Préfecture
+          </p>
 
-      <div className="relative z-10 mx-auto flex max-w-5xl flex-col items-center px-4 pb-24 pt-28 text-center md:pt-32">
-        <span className="mb-6 inline-flex items-center rounded-full bg-secondary/90 px-4 py-1.5 text-xs font-semibold text-white shadow md:text-sm">
-          ✅ Enlèvement gratuit · Agréé
-          Préfecture IDF
-        </span>
+          <h1 className="mt-5 text-4xl font-black leading-tight md:text-6xl">
+            Épaviste agréé en <span className="text-secondary-light">Île-de-France</span>
+          </h1>
 
-        <h1 className="text-5xl font-black leading-tight text-white md:text-7xl">
-          Épaviste Agréé{" "}
-          <span className="bg-gradient-to-r from-secondary to-secondary-light bg-clip-text text-transparent">
-            Île-de-France
-          </span>
-        </h1>
+          <p className="mt-5 max-w-xl text-lg text-white/85 md:text-xl">
+            On vient chercher votre épave <strong className="text-white">gratuitement</strong> sous 24 à 48 h, on vous
+            rachète les véhicules qui ont encore de la valeur et on vous remet le certificat de destruction.
+          </p>
 
-        <p className="mt-6 max-w-3xl text-xl text-gray-300">
-          Enlèvement épave{" "}
-          <strong className="text-secondary">GRATUIT</strong> sous 24h · Rachat
-          au <strong className="text-secondary">meilleur prix</strong> ·
-          Certificat de destruction VHU officiel
-        </p>
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a
+              href={SITE_CONFIG.phoneHref}
+              className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-secondary px-7 py-4 text-lg font-bold text-white shadow-lg shadow-black/25 transition hover:bg-secondary-dark"
+            >
+              <PhoneIcon size={22} />
+              <span className="whitespace-nowrap">Appeler le {SITE_CONFIG.phone}</span>
+            </a>
+            <Link
+              href="#devis"
+              className="inline-flex items-center justify-center rounded-xl bg-white/10 px-7 py-4 text-lg font-semibold ring-1 ring-white/30 transition hover:bg-white/15"
+            >
+              Estimation gratuite en 2 min
+            </Link>
+          </div>
 
-        <div className="mt-10 flex w-full max-w-xl flex-col gap-4 sm:max-w-none sm:flex-row sm:justify-center">
-          <a
-            href={SITE_CONFIG.phoneHref}
-            className="inline-flex items-center justify-center rounded-xl bg-secondary px-8 py-4 text-lg font-bold text-white shadow-lg animate-pulse-cta transition hover:scale-105 hover:bg-secondary-dark"
-          >
-            📞 Appel gratuit :&nbsp;<span className="whitespace-nowrap">{SITE_CONFIG.phone}</span>
-          </a>
-          <Link
-            href="#devis"
-            className="inline-flex items-center justify-center rounded-xl border-2 border-white px-8 py-4 text-lg font-semibold text-white transition hover:bg-white/10"
-          >
-            Devis gratuit en 2 minutes →
-          </Link>
+          <ul className="mt-7 grid grid-cols-2 gap-x-4 gap-y-3 text-sm text-white/90 md:text-base">
+            <li className="flex items-center gap-2">
+              <EuroIcon size={18} className="shrink-0 text-secondary-light" />
+              0 € d’enlèvement
+            </li>
+            <li className="flex items-center gap-2">
+              <ClockIcon size={18} className="shrink-0 text-secondary-light" />
+              7j/7, de 7 h à 22 h
+            </li>
+            <li className="flex items-center gap-2">
+              <AwardIcon size={18} className="shrink-0 text-secondary-light" />
+              {`${SITE_CONFIG.vehiclesCount.toLocaleString("fr-FR")}+ véhicules enlevés`}
+            </li>
+            <li className="flex items-center gap-2">
+              <CheckIcon size={18} className="shrink-0 text-secondary-light" />
+              Membre FEDEREC
+            </li>
+          </ul>
         </div>
 
-        <div className="mt-8">
-          <SocialProof />
+        <div className="relative">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-2xl ring-1 ring-white/15">
+            <Image
+              src="/realisations/enlevement-mazda-cx5-accidentee.webp"
+              alt="Véhicule accidenté chargé sur la dépanneuse plateau d'Épaviste IDF Pro"
+              fill
+              priority
+              fetchPriority="high"
+              sizes="(min-width: 768px) 45vw, 100vw"
+              className="object-cover"
+            />
+          </div>
+          <p className="absolute bottom-3 left-3 rounded-full bg-black/60 px-3 py-1 text-xs font-medium backdrop-blur">
+            Photo réelle d’un de nos enlèvements
+          </p>
         </div>
-
-        <a
-          href="#services"
-          className="mt-16 animate-bounce text-sm text-gray-400 hover:text-white"
-          aria-label="Défiler vers le contenu"
-        >
-          ↓
-        </a>
       </div>
     </section>
   );

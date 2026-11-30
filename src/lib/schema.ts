@@ -43,7 +43,7 @@ export function siteWideGraphSchema(): object {
         description: SITE_CONFIG.description,
         url: baseUrl,
         image:
-          "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1200&h=630&fit=crop&q=80",
+          "https://epaviste-idf-pro.fr/realisations/enlevement-golf-gti-accidentee.webp",
         telephone: phone,
         email: SITE_CONFIG.email,
         priceRange: "Gratuit",

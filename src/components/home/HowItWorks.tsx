@@ -1,21 +1,23 @@
+import { CheckIcon, PhoneIcon, TruckIcon } from "@/components/ui/Icons";
+
 const steps = [
   {
     n: "01",
     title: "Contactez-nous",
     body: "Appelez ou remplissez le formulaire en ligne. Devis 100% gratuit et sans engagement en moins de 2 minutes.",
-    icon: "📞",
+    Icon: PhoneIcon,
   },
   {
     n: "02",
     title: "On se déplace chez vous",
     body: "Notre équipe intervient sous 24h dans tout le département. Déplacement gratuit, nous venons à l’adresse de votre choix.",
-    icon: "🚚",
+    Icon: TruckIcon,
   },
   {
     n: "03",
     title: "On règle tout",
     body: "Certificat de destruction remis sur place. Règlement immédiat si rachat. Votre véhicule est pris en charge légalement.",
-    icon: "✅",
+    Icon: CheckIcon,
   },
 ];
 
@@ -45,8 +47,8 @@ export function HowItWorks() {
                 />
               ) : null}
               <div className="relative flex flex-col items-center text-center md:items-start md:text-left">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 text-2xl">
-                  {s.icon}
+                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                  <s.Icon size={28} />
                 </div>
                 <span className="mt-4 inline-flex rounded-lg bg-primary/10 px-3 py-1 text-sm font-black text-primary">
                   {s.n}

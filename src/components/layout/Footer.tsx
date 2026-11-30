@@ -20,7 +20,6 @@ export function Footer() {
           <p className="mt-3 text-sm text-neutral-300">{SITE_CONFIG.description}</p>
           <ul className="mt-4 space-y-2 text-sm text-neutral-400">
             <li>✓ Agréé VHU Préfecture</li>
-            <li>✓ Assurance RC Pro</li>
             <li>✓ Intervention 7j/7</li>
           </ul>
         </div>

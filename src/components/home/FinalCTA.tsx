@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SITE_CONFIG } from "@/lib/constants";
+import { PhoneIcon } from "@/components/ui/Icons";
 
 export function FinalCTA() {
   return (
@@ -16,7 +17,7 @@ export function FinalCTA() {
             href={SITE_CONFIG.phoneHref}
             className="inline-flex w-full max-w-sm items-center justify-center rounded-xl bg-secondary px-8 py-4 text-lg font-bold shadow-lg transition hover:scale-105 hover:bg-secondary-dark sm:w-auto"
           >
-            📞 {SITE_CONFIG.phone}
+            <PhoneIcon size={18} className="mr-1.5 inline -mt-0.5" /><span className="whitespace-nowrap">{SITE_CONFIG.phone}</span>
           </a>
           <Link
             href="#devis"

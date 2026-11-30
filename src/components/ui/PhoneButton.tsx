@@ -1,5 +1,6 @@
 import { SITE_CONFIG } from "@/lib/constants";
 import { cn } from "@/lib/cn";
+import { PhoneIcon } from "@/components/ui/Icons";
 
 type Props = {
   className?: string;
@@ -15,7 +16,7 @@ export function PhoneButton({ className, showIcon = true }: Props) {
         className,
       )}
     >
-      {showIcon ? <span aria-hidden>📞</span> : null}
+      {showIcon ? <PhoneIcon size={18} /> : null}
       <span>Appeler : {SITE_CONFIG.phone}</span>
     </a>
   );

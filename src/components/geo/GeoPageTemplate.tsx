@@ -6,6 +6,7 @@ import { getDeptPageSeo } from "@/lib/dept-page-seo";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 import { FAQSchema } from "@/components/seo/FAQSchema";
 import { QuoteForm } from "@/components/home/QuoteForm";
+import { PhoneIcon } from "@/components/ui/Icons";
 
 function InlineRichText({ text }: { text: string }): ReactNode {
   const nodes: ReactNode[] = [];
@@ -68,7 +69,7 @@ export function GeoPageTemplate({ dept }: { dept: GeoDeptData }) {
               href={SITE_CONFIG.phoneHref}
               className="inline-flex items-center justify-center rounded-xl bg-secondary px-8 py-4 text-lg font-bold shadow-lg hover:bg-secondary-dark"
             >
-              📞 {SITE_CONFIG.phone}
+              <PhoneIcon size={18} className="mr-1.5 inline -mt-0.5" /><span className="whitespace-nowrap">{SITE_CONFIG.phone}</span>
             </a>
             <Link
               href="#devis"
@@ -205,7 +206,7 @@ export function GeoPageTemplate({ dept }: { dept: GeoDeptData }) {
               href={SITE_CONFIG.phoneHref}
               className="rounded-xl bg-secondary px-6 py-3 font-bold text-white hover:bg-secondary-dark"
             >
-              📞 Appeler {SITE_CONFIG.phone}
+              <PhoneIcon size={18} className="mr-1.5 inline -mt-0.5" />Appeler le <span className="whitespace-nowrap">{SITE_CONFIG.phone}</span>
             </a>
             <Link
               href="#devis"

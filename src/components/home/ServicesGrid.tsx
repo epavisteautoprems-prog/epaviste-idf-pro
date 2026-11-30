@@ -1,38 +1,39 @@
 import Link from "next/link";
+import { ClockIcon, EuroIcon, FileIcon, MapPinIcon, ShieldIcon, TruckIcon } from "@/components/ui/Icons";
 
 const services = [
   {
-    emoji: "🚗",
+    Icon: TruckIcon,
     title: "Enlèvement épave gratuit",
     desc: "Déplacement et enlèvement offerts, partout en IDF",
     href: "/enlevement-epave-gratuit",
   },
   {
-    emoji: "💶",
+    Icon: EuroIcon,
     title: "Rachat épave",
     desc: "Estimation immédiate, paiement comptant ou virement",
     href: "/rachat-epave",
   },
   {
-    emoji: "📋",
+    Icon: FileIcon,
     title: "Certificat de destruction",
     desc: "Document officiel remis sur place, valeur légale",
     href: "/certificat-destruction",
   },
   {
-    emoji: "⏰",
+    Icon: ClockIcon,
     title: "Intervention sous 24h",
     desc: "Disponible 7j/7 de 7h à 22h, y compris week-end",
     href: "/epaviste-agree",
   },
   {
-    emoji: "🗺️",
+    Icon: MapPinIcon,
     title: "Toute l’Île-de-France",
     desc: "Couvrons les 8 départements : 75, 77, 78, 91, 92, 93, 94, 95",
     href: "/epaviste-agree",
   },
   {
-    emoji: "🏆",
+    Icon: ShieldIcon,
     title: "Agréé Préfecture",
     desc: "Agrément VHU officiel, conformité réglementaire totale",
     href: "/vehicule-hors-usage",
@@ -68,11 +69,8 @@ export function ServicesGrid() {
               href={s.href}
               className="group rounded-xl border border-neutral-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
             >
-              <div
-                className="flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-4xl"
-                aria-hidden
-              >
-                {s.emoji}
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-secondary/10 text-secondary">
+                <s.Icon size={28} />
               </div>
               <h3 className="mt-4 text-xl font-bold text-primary">{s.title}</h3>
               <p className="mt-2 text-neutral-600">{s.desc}</p>
