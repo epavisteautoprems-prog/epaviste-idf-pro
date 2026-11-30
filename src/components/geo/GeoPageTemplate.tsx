@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { GeoDeptData } from "@/types";
-import { SITE_CONFIG, SERVICE_PAGES } from "@/lib/constants";
+import { SITE_CONFIG, SERVICE_PAGES, CITIES } from "@/lib/constants";
 import { getDeptPageSeo } from "@/lib/dept-page-seo";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 import { FAQSchema } from "@/components/seo/FAQSchema";
@@ -162,10 +162,12 @@ export function GeoPageTemplate({ dept }: { dept: GeoDeptData }) {
           <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
             {dept.citySlugs.length
               ? dept.citySlugs.map((slug) => {
-                  const label = slug
-                    .split("-")
-                    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-                    .join(" ");
+                  const label =
+                    CITIES.find((c) => c.slug === slug)?.name ??
+                    slug
+                      .split("-")
+                      .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+                      .join(" ");
                   return (
                     <Link
                       key={slug}

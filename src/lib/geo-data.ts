@@ -4,21 +4,8 @@ import { CITY_LONG_DESCRIPTION } from "@/content/geo/cityLongDescription";
 import { DEPT_LONG_DESCRIPTION } from "@/content/geo/deptLongDescription";
 
 function citySlugsForDept(code: string): string[] {
-  const map: Record<string, string[]> = {
-    "75": ["paris"],
-    "92": [
-      "boulogne-billancourt",
-      "nanterre",
-      "asnieres-sur-seine",
-    ],
-    "93": ["saint-denis", "montreuil"],
-    "94": ["vitry-sur-seine", "creteil"],
-    "78": ["versailles"],
-    "95": ["argenteuil"],
-    "77": [],
-    "91": [],
-  };
-  return map[code] ?? [];
+  // Toutes les villes du département : chaque page ville reçoit un lien depuis sa page département.
+  return CITIES.filter((c) => c.dept === code).map((c) => c.slug);
 }
 
 function deptBase(
