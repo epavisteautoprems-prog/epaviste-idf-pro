@@ -82,10 +82,10 @@ L’**A6**, la **Francilienne** et les **campus** génèrent des épaves « fin 
 Le **patrimoine**, les **centres historiques** et les **longues allées privées** appellent discrétion et respect des revêtements. Les **zones d’activités** et **logistique** voient des utilitaires en fin de vie : nous adaptons **plateau**, **horaires** et **documents** société ou particulier.`,
   },
   "77": {
-    metaTitle: "Épaviste Seine-et-Marne (77) | Enlèvement Épave Gratuit – Rachat IDF",
+    metaTitle: "Épaviste 77 · Enlèvement d’épave gratuit",
     metaDescription:
-      "Épaviste 77 ✓ Meaux, Melun, Chelles ✓ Enlèvement gratuit ✓ Rachat épave ✓ VHU agréé. Grande couronne est, devis gratuit 7j/7.",
-    pageH1: "Épaviste Seine-et-Marne (77) | Enlèvement Épave Gratuit Meaux, Melun, Chelles",
+      "Épaviste 77 en Seine-et-Marne : enlèvement d’épave gratuit ou rachat à Meaux, Melun, Chelles et alentours, VHU agréé, 7j/7. Appelez pour un devis gratuit.",
+    pageH1: "Épaviste 77 Seine-et-Marne | Enlèvement Épave Gratuit Meaux, Melun, Chelles",
     communesRichText: `Nous organisons des enlèvements sur **Meaux**, **Melun**, **Chelles**, **Lagny-sur-Marne**, **Torcy**, **Noisiel**, **Pontault-Combault**, **Roissy-en-Brie**, **Chessy**, **Provins**, **Fontainebleau** et **Dammarie-les-Lys**, et plus largement sur tout le **77**.
 
 La **distance** et la **diversité des accès** — lotissements, zones touristiques, axes **A4** / **Francilienne** — nous obligent à une **estimation réaliste** des délais. Les **photos** et le **PTAC** pour utilitaires évitent les second passages ; le **rachat** ou la **gratuité réglementaire** est expliqué **avant** le déplacement.`,

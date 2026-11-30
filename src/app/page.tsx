@@ -39,9 +39,9 @@ const keywords = [
 
 export async function generateMetadata(): Promise<Metadata> {
   const title =
-    "Épaviste Agréé Île-de-France | Enlèvement Épave Gratuit 7j/7 – Rachat au Meilleur Prix";
+    "Épaviste Île-de-France · Enlèvement gratuit";
   const description =
-    "Épaviste agréé IDF ✓ Enlèvement épave gratuit 24h ✓ Rachat au meilleur prix ✓ Certificat destruction ✓ 7j/7, 8 départements. Devis gratuit rapide 24h.";
+    "Épaviste en Île-de-France : enlèvement d’épave gratuit ou rachat, certificat de destruction remis, 7j/7 de 7h à 22h. Appelez pour fixer le passage.";
   const url = SITE_CONFIG.url;
   const ogImage =
     "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1200&h=630&fit=crop&q=80";

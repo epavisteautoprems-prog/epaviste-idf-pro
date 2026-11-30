@@ -6,10 +6,9 @@ const entries: Record<
   { title: string; description: string; keywords: string[] }
 > = {
   "/enlevement-epave-gratuit": {
-    title:
-      "Enlèvement Épave Gratuit Île-de-France | Intervention 7j/7 – Agréé VHU",
+    title: "Épaviste gratuit IDF : enlèvement d’épave gratuit",
     description:
-      "Enlèvement épave gratuit IDF ✓ 7j/7 7h–22h ✓ Épaviste agréé ✓ Certificat destruction ✓ Paris & 8 départements. Devis gratuit, sans engagement.",
+      "Épaviste gratuit en Île-de-France : enlèvement de votre épave sans frais, 7j/7 de 7h à 22h, certificat de destruction remis. Appelez pour fixer le passage.",
     keywords: [
       "enlèvement épave gratuit",
       "épave gratuite idf",
@@ -20,10 +19,9 @@ const entries: Record<
     ],
   },
   "/rachat-epave": {
-    title:
-      "Rachat Épave Île-de-France | Estimation Gratuite & Paiement Immédiat",
+    title: "Rachat d’épave voiture en Île-de-France | Épaviste IDF",
     description:
-      "Rachat épave IDF ✓ Estimation gratuite ✓ Paiement jour J ✓ Voiture accidentée, sans CT ✓ 8 départements. Appelez pour une fourchette honnête.",
+      "Rachat d’épave voiture en Île-de-France : estimation gratuite par téléphone, paiement le jour de l’enlèvement, même accidentée ou sans CT. Appelez-nous.",
     keywords: [
       "rachat épave idf",
       "prix rachat épave",

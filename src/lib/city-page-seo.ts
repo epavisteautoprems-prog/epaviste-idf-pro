@@ -10,12 +10,11 @@ export type CityPageSeo = {
 
 export const CITY_PAGE_SEO: Record<string, CityPageSeo> = {
   paris: {
-    metaTitle:
-      "Épaviste Paris | Enlèvement & Rachat Épave Gratuit 7j/7 – Paris (75)",
+    metaTitle: "Épaviste Paris · Enlèvement d’épave gratuit",
     metaDescription:
-      "Épaviste Paris ✓ 20 arrondissements ✓ Enlèvement épave gratuit ✓ Rachat ✓ Certificat VHU ✓ 7j/7. Devis immédiat, intervention sous 24–48 h.",
+      "Épaviste à Paris, dans les 20 arrondissements : enlèvement d’épave gratuit ou rachat, certificat VHU remis, passage sous 24 à 48 h. Appelez pour un devis.",
     pageH1:
-      "Épaviste Paris | Enlèvement & Rachat Épave Gratuit 7j/7 dans les 20 Arrondissements",
+      "Épaviste Paris | Enlèvement & Rachat d’Épave Gratuit 7j/7 dans les 20 Arrondissements",
   },
   "boulogne-billancourt": {
     metaTitle:
