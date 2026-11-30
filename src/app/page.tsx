@@ -5,7 +5,6 @@ import { QuoteForm } from "@/components/home/QuoteForm";
 import { ServicesGrid } from "@/components/home/ServicesGrid";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { StatsSection } from "@/components/home/StatsSection";
-import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { FaqSection } from "@/components/home/FaqSection";
 import { BlogPreview } from "@/components/home/BlogPreview";
 import { FinalCTA } from "@/components/home/FinalCTA";
@@ -80,7 +79,6 @@ export default function HomePage() {
       <HowItWorks />
       <HomeSeoArticle />
       <StatsSection />
-      <TestimonialsSection />
       <FaqSection />
       <BlogPreview />
       <FinalCTA />

@@ -99,16 +99,6 @@ export function EnlevementEpaveGratuitLongForm() {
         <Link href="/epaviste-paris">Paris</Link> aux lotissements de grande
         couronne : seul le contexte d’accès change, pas la rigueur du protocole.
       </p>
-      <h2>Témoignages clients (extraits) — enlèvement épave gratuit</h2>
-      <p>
-        <em>«&nbsp;Stationnement résident à Colombes, voiture sans CT depuis un
-        an : passage du camion le lendemain, aucun frais, syndic
-        satisfait.&nbsp;»</em> — Camille, 92.{" "}
-        <em>«&nbsp;Cour étroite à Montreuil, ils ont repéré le bon angle pour le
-        plateau. Certificat reçu comme promis.&nbsp;»</em> — Farid, 93.{" "}
-        <em>«&nbsp;Grand parking souterrain à Créteil : hauteur limite, ils
-        avaient prévu le bon gabarit après mes photos.&nbsp;»</em> — Élodie, 94.
-      </p>
       <h2>Zones couvertes : les 8 départements sans exception</h2>
       <p>
         <Link href="/epaviste-paris-75">Paris (75)</Link>,{" "}
@@ -231,14 +221,6 @@ export function RachatEpaveLongForm() {
         conditions, indiquez dès l’appel si le véhicule a été immobilisé longtemps
         : les freins grippés ou les pneus à plat ne sont pas un obstacle pour un
         professionnel équipé, mais ils influencent le temps de chargement.
-      </p>
-      <h2>Témoignages — rachat épave</h2>
-      <p>
-        <em>«&nbsp;Sinistre total déclaré, l’assureur voulait une trace propre :
-        rachat le jour même, papier conforme.&nbsp;»</em> — Julien, 78.{" "}
-        <em>«&nbsp;Estimation au téléphone tenue après inspection, rare dans ce
-        secteur.&nbsp;»</em> — Nadia, 92. <em>«&nbsp;Flotte de deux utilitaires,
-        passage groupé, virement instantané validé.&nbsp;»</em> — Karim, 93.
       </p>
     </>
   );

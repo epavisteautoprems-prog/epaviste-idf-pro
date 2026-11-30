@@ -72,13 +72,6 @@ export function siteWideGraphSchema(): object {
           addressRegion: "Île-de-France",
           addressCountry: "FR",
         },
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: String(SITE_CONFIG.rating),
-          reviewCount: String(SITE_CONFIG.reviewCount),
-          bestRating: "5",
-          worstRating: "1",
-        },
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Services Épaviste",

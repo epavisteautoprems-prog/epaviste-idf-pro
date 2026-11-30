@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
+import { SITE_CONFIG } from "@/lib/constants";
 
 const contactSchema = z.object({
   marque: z.string().min(1).max(80),
@@ -105,7 +106,40 @@ export async function POST(request: Request) {
       );
     }
   } else {
-    console.info("[contact] (dev) pas de RESEND_API_KEY — log console:", data);
+    // Sans clé Resend : envoi via FormSubmit (gratuit, sans compte).
+    // Au tout premier envoi, FormSubmit envoie un email d'activation à
+    // CONTACT_TO_EMAIL : cliquer une fois sur « Activate Form ».
+    const toEnv = process.env.CONTACT_TO_EMAIL;
+    const failMsg = `Envoi impossible pour le moment. Appelez-nous au ${SITE_CONFIG.phone}.`;
+    if (!toEnv) {
+      console.error("[contact] CONTACT_TO_EMAIL manquant dans les variables Vercel");
+      return NextResponse.json({ success: false, message: failMsg }, { status: 502 });
+    }
+    const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(toEnv)}`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+        Origin: SITE_CONFIG.url,
+        Referer: `${SITE_CONFIG.url}/contact`,
+      },
+      body: JSON.stringify({
+        _subject: subject,
+        _template: "table",
+        _captcha: "false",
+        Prénom: data.prenom,
+        Téléphone: data.telephone,
+        Marque: data.marque,
+        Année: data.annee,
+        État: data.etat,
+        "Code postal": data.codePostal,
+      }),
+      cache: "no-store",
+    });
+    if (!res.ok) {
+      console.error("FormSubmit error", res.status, (await res.text()).slice(0, 300));
+      return NextResponse.json({ success: false, message: failMsg }, { status: 502 });
+    }
   }
 
   return NextResponse.json({

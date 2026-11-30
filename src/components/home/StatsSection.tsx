@@ -27,9 +27,9 @@ export function StatsSection() {
           </div>
           <div className="text-center">
             <p className="text-4xl font-black text-secondary md:text-5xl">
-              <CounterAnimation end={98} suffix="%" decimals={0} />
+              <CounterAnimation end={0} suffix=" €" decimals={0} />
             </p>
-            <p className="mt-2 text-sm text-white/80">Clients satisfaits</p>
+            <p className="mt-2 text-sm text-white/80">Frais d’enlèvement</p>
           </div>
           <div className="text-center">
             <p className="text-4xl font-black text-secondary md:text-5xl">

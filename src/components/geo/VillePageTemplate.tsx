@@ -84,7 +84,6 @@ export function VillePageTemplate({ city }: { city: GeoCityData }) {
   const pageH1 =
     citySeo?.pageH1 ??
     `Épaviste ${city.name} (${city.deptCode}) — gratuit & agréé`;
-  const villeTestimonials = city.testimonials.slice(0, 2);
   const nearbyCities = CITIES.filter(
     (c) => c.dept === city.deptCode && c.slug !== city.slug,
   )
@@ -284,26 +283,6 @@ export function VillePageTemplate({ city }: { city: GeoCityData }) {
         </div>
       </section>
 
-      <section className="bg-white py-14">
-        <div className="mx-auto max-w-6xl px-4">
-          <h2 className="text-2xl font-bold text-primary">
-            Avis clients — {city.name}
-          </h2>
-          <div className="mt-8 grid gap-6 md:grid-cols-2">
-            {villeTestimonials.map((t) => (
-              <blockquote
-                key={t.author + t.date}
-                className="rounded-xl border-l-4 border-secondary bg-neutral-50 p-6"
-              >
-                <p className="italic text-neutral-700">“{t.text}”</p>
-                <footer className="mt-4 text-sm text-neutral-500">
-                  {t.author} — {t.city} — {t.date}
-                </footer>
-              </blockquote>
-            ))}
-          </div>
-        </div>
-      </section>
 
       <section className="bg-neutral-50 py-14">
         <div className="mx-auto max-w-3xl px-4">

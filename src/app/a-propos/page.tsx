@@ -20,9 +20,7 @@ export default function Page() {
         c’est possible.
       </p>
       <p>
-        {SITE_CONFIG.vehiclesCount.toLocaleString("fr-FR")}+ véhicules traités,
-        note moyenne {SITE_CONFIG.rating}/5 sur la base de{" "}
-        {SITE_CONFIG.reviewCount} avis — nous combinons réactivité, transparence
+        {SITE_CONFIG.vehiclesCount.toLocaleString("fr-FR")}+ véhicules traités — nous combinons réactivité, transparence
         et respect de la réglementation VHU.
       </p>
       <p>

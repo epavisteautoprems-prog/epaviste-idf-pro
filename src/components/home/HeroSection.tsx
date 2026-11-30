@@ -25,7 +25,7 @@ export function HeroSection() {
 
       <div className="relative z-10 mx-auto flex max-w-5xl flex-col items-center px-4 pb-24 pt-28 text-center md:pt-32">
         <span className="mb-6 inline-flex items-center rounded-full bg-secondary/90 px-4 py-1.5 text-xs font-semibold text-white shadow md:text-sm">
-          ⭐ {SITE_CONFIG.rating}/5 · {SITE_CONFIG.reviewCount} avis Google · Agréé
+          ✅ Enlèvement gratuit · Agréé
           Préfecture IDF
         </span>
 

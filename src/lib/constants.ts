@@ -7,11 +7,9 @@ export const SITE_CONFIG = {
   phone: "07 56 84 25 87",
   phoneHref: "tel:+33756842587",
   email: "contact@epaviste-idf-pro.fr",
-  url: "https://www.epaviste-idf-pro.fr",
+  url: "https://epaviste-idf-pro.fr",
   address: "Île-de-France, France",
   openingHours: "Lun-Dim 7h-22h",
-  rating: 4.9,
-  reviewCount: 247,
   vehiclesCount: 2350,
   tagline:
     "Épaviste agréé • Enlèvement gratuit 24h/24 • Rachat au meilleur prix",
