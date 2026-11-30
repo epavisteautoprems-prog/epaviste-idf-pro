@@ -15,7 +15,7 @@ export function StatsSection() {
     <section className="bg-primary py-16 text-white md:py-20">
       <div className="mx-auto max-w-6xl px-4">
         <h2 className="text-center text-3xl font-bold md:text-4xl">
-          Le numéro 1 de l’épaviste en Île-de-France
+          Pourquoi choisir Épaviste IDF Pro ?
         </h2>
 
         <div className="mt-12 grid grid-cols-2 gap-8 md:grid-cols-4">

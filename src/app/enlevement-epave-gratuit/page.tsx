@@ -44,7 +44,7 @@ export default function Page() {
             <span className="text-white">Enlèvement épave gratuit</span>
           </nav>
           <h1 className="mt-6 text-4xl font-black md:text-5xl">
-            Enlèvement Épave Gratuit en Île-de-France | Intervention 24h/24
+            Enlèvement Épave Gratuit en Île-de-France | Intervention 7j/7
           </h1>
           <p className="mt-4 text-xl text-white/90">
             Déplacement offert, prise en charge par épaviste agréé VHU,

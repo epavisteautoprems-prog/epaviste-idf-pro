@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title: {
     template: "%s | Épaviste IDF",
     default:
-      "Épaviste IDF | Agréé Île-de-France — enlèvement épave gratuit 24h/24",
+      "Épaviste IDF | Agréé Île-de-France — enlèvement épave gratuit 7j/7",
   },
   description: SITE_CONFIG.description,
   keywords: [

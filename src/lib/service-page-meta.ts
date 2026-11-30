@@ -7,7 +7,7 @@ const entries: Record<
 > = {
   "/enlevement-epave-gratuit": {
     title:
-      "Enlèvement Épave Gratuit Île-de-France | Intervention 24h/24 – Agréé VHU",
+      "Enlèvement Épave Gratuit Île-de-France | Intervention 7j/7 – Agréé VHU",
     description:
       "Enlèvement épave gratuit IDF ✓ 7j/7 7h–22h ✓ Épaviste agréé ✓ Certificat destruction ✓ Paris & 8 départements. Devis gratuit, sans engagement.",
     keywords: [

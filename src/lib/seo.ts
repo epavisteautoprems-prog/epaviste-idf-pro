@@ -112,7 +112,7 @@ export function generateCityMetadata(
   city: CitySummary,
   path: string,
 ): Metadata {
-  const title = `Épaviste ${city.name} | Enlèvement & Rachat Épave Gratuit 24h/24 – ${city.dept}`;
+  const title = `Épaviste ${city.name} | Enlèvement & Rachat Épave Gratuit 7j/7 – ${city.dept}`;
   const description = `${city.description} Contactez ${SITE_CONFIG.name} pour un devis et un enlèvement sous 24–48 h.`;
   return buildMetadata({
     title,

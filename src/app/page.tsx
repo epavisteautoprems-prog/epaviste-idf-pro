@@ -39,7 +39,7 @@ const keywords = [
 
 export async function generateMetadata(): Promise<Metadata> {
   const title =
-    "Épaviste Agréé Île-de-France | Enlèvement Épave Gratuit 24h/24 – Rachat au Meilleur Prix";
+    "Épaviste Agréé Île-de-France | Enlèvement Épave Gratuit 7j/7 – Rachat au Meilleur Prix";
   const description =
     "Épaviste agréé IDF ✓ Enlèvement épave gratuit 24h ✓ Rachat au meilleur prix ✓ Certificat destruction ✓ 7j/7, 8 départements. Devis gratuit rapide 24h.";
   const url = SITE_CONFIG.url;

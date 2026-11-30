@@ -48,7 +48,7 @@ export function HeroSection() {
             href={SITE_CONFIG.phoneHref}
             className="inline-flex items-center justify-center rounded-xl bg-secondary px-8 py-4 text-lg font-bold text-white shadow-lg animate-pulse-cta transition hover:scale-105 hover:bg-secondary-dark"
           >
-            📞 Appel Gratuit : {SITE_CONFIG.phone}
+            📞 Appel gratuit :&nbsp;<span className="whitespace-nowrap">{SITE_CONFIG.phone}</span>
           </a>
           <Link
             href="#devis"

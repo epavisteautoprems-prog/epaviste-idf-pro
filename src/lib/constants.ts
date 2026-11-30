@@ -18,7 +18,7 @@ export const SITE_CONFIG = {
   openingHours: "Lun-Dim 7h-22h",
   vehiclesCount: 2350,
   tagline:
-    "Épaviste agréé • Enlèvement gratuit 24h/24 • Rachat au meilleur prix",
+    "Épaviste agréé • Enlèvement gratuit 7j/7 • Rachat au meilleur prix",
   description:
     "Épaviste agréé en Île-de-France. Enlèvement épave gratuit sous 24h, rachat épave au meilleur prix, certificat de destruction VHU officiel. Intervention dans les 8 départements IDF.",
 } as const;

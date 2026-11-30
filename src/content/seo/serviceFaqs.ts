@@ -18,7 +18,7 @@ export const FAQ_ENLEVEMENT_EPAVE: FAQ[] = [
       "Carte grise (ou déclaration de perte/vol), pièce d’identité, justificatif de domicile. Sans carte grise, le numéro VIN et les démarches afférentes permettent souvent d’avancer : nous vous guidons selon votre situation.",
   },
   {
-    question: "Intervention 24h/24 : comment ça marche concrètement ?",
+    question: "Intervention 7j/7 de 7 h à 22 h : comment ça marche concrètement ?",
     answer:
       "Nous sommes joignables 7j/7 de 7h à 22h pour planifier ou modifier un créneau. Le passage du camion est en général sous 24 à 48 h selon secteur et accès ; le jour même est parfois possible sur Paris et petite couronne.",
   },
