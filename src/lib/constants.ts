@@ -8,7 +8,13 @@ export const SITE_CONFIG = {
   phoneHref: "tel:+33756842587",
   email: "contact@epaviste-idf-pro.fr",
   url: "https://epaviste-idf-pro.fr",
-  address: "Île-de-France, France",
+  address: "21 rue du Commandant Raynald, 93360 Neuilly-Plaisance",
+  /** Adresse réelle (doit correspondre exactement à la fiche Google Business Profile). */
+  location: {
+    streetAddress: "21 rue du Commandant Raynald",
+    postalCode: "93360",
+    addressLocality: "Neuilly-Plaisance",
+  },
   openingHours: "Lun-Dim 7h-22h",
   vehiclesCount: 2350,
   tagline:

@@ -80,6 +80,8 @@ export interface ArticleFrontmatter {
   updatedAt: string;
   author: string;
   authorRole: string;
+  /** Nombre de mots du corps de l'article. */
+  wordCount?: number;
   readingTime: string;
   category: string;
   image: string;

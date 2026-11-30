@@ -1,5 +1,5 @@
 import type { Article, BreadcrumbItem, FAQ, Service } from "@/types";
-import { SITE_CONFIG } from "@/lib/constants";
+import { DEPARTMENTS, SITE_CONFIG } from "@/lib/constants";
 
 const sameAs: string[] = [];
 
@@ -62,13 +62,15 @@ export function siteWideGraphSchema(): object {
           opens: "07:00",
           closes: "22:00",
         },
-        areaServed: {
-          "@type": "AdministrativeArea",
-          name: "Île-de-France",
-        },
+        areaServed: [
+          { "@type": "AdministrativeArea", name: "Île-de-France" },
+          ...DEPARTMENTS.map((d) => ({ "@type": "AdministrativeArea", name: `${d.name} (${d.code})` })),
+        ],
         address: {
           "@type": "PostalAddress",
-          streetAddress: SITE_CONFIG.address,
+          streetAddress: SITE_CONFIG.location.streetAddress,
+          postalCode: SITE_CONFIG.location.postalCode,
+          addressLocality: SITE_CONFIG.location.addressLocality,
           addressRegion: "Île-de-France",
           addressCountry: "FR",
         },
@@ -156,9 +158,9 @@ export function articleSchema(article: Article): object {
     datePublished: article.publishedAt,
     dateModified: article.updatedAt,
     author: {
-      "@type": "Person",
+      "@type": "Organization",
+      "@id": orgId,
       name: article.author,
-      jobTitle: article.authorRole,
     },
     publisher: {
       "@type": "Organization",

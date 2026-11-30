@@ -30,9 +30,12 @@ export function getPostBySlug(slug: string): ArticleData | null {
     keywords: fm.keywords ?? [],
     publishedAt: fm.publishedAt,
     updatedAt: fm.updatedAt,
-    author: fm.author,
-    authorRole: fm.authorRole,
-    readingTime: fm.readingTime ?? `${Math.max(1, Math.round(rt.minutes))} min`,
+    // Auteur = l'entreprise (pas de personne fictive).
+    author: SITE_CONFIG.schemaBrandName,
+    authorRole: "Équipe épaviste agréé VHU",
+    // Temps de lecture réel (et non une valeur saisie à la main).
+    readingTime: `${Math.max(1, Math.round(rt.minutes))} min`,
+    wordCount: rt.words,
     category: fm.category,
     image: fm.image,
     imageAlt: fm.imageAlt,
@@ -47,6 +50,18 @@ export function getAllPostsSorted(): ArticleData[] {
       (a, b) =>
         new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime(),
     );
+}
+
+/** Article trop court pour être utile : retiré de l'index Google en attendant sa réécriture. */
+export const THIN_POST_WORDS = 300;
+
+export function isThinPost(slug: string): boolean {
+  const p = getPostBySlug(slug);
+  return !p || (p.wordCount ?? 0) < THIN_POST_WORDS;
+}
+
+export function getIndexablePostSlugs(): string[] {
+  return getPostSlugs().filter((slug) => !isThinPost(slug));
 }
 
 export function toArticleUrl(slug: string): string {

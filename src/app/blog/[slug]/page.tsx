@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
-import { getPostBySlug, getPostSlugs, getAllPostsSorted, toArticleUrl } from "@/lib/blog";
+import { getPostBySlug, getPostSlugs, getAllPostsSorted, toArticleUrl, THIN_POST_WORDS } from "@/lib/blog";
 import { generateBlogMetadata } from "@/lib/seo";
 import { ArticleLayout } from "@/components/blog/ArticleLayout";
 import { mdxComponents } from "@/lib/mdx-components";
@@ -22,7 +22,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = params;
   const post = getPostBySlug(slug);
   if (!post) return { title: "Article" };
-  return generateBlogMetadata(post);
+  const meta = generateBlogMetadata(post);
+  // Article trop court : retiré de l'index Google en attendant sa réécriture.
+  if ((post.wordCount ?? 0) < THIN_POST_WORDS) {
+    return { ...meta, robots: { index: false, follow: true } };
+  }
+  return meta;
 }
 
 export default async function BlogArticlePage({ params }: Props) {

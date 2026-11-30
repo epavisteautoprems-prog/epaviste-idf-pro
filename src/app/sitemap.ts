@@ -6,12 +6,13 @@ import {
   SERVICE_PAGES,
   SITE_CONFIG,
 } from "@/lib/constants";
-import { getPostSlugs } from "@/lib/blog";
+import { getIndexablePostSlugs } from "@/lib/blog";
 
 const base = SITE_CONFIG.url.replace(/\/$/, "");
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  // Date de dernière mise à jour réelle du contenu (à changer quand le contenu change).
+  const now = new Date("2026-11-30");
 
   const entries: MetadataRoute.Sitemap = [
     { url: `${base}/`, lastModified: now, changeFrequency: "weekly", priority: 1 },
@@ -62,7 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   });
 
-  for (const slug of getPostSlugs()) {
+  for (const slug of getIndexablePostSlugs()) {
     entries.push({
       url: `${base}/blog/${slug}`,
       lastModified: now,
