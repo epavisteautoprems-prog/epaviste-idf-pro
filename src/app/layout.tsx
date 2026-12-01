@@ -10,6 +10,7 @@ import { WebVitalsTracker } from "@/components/seo/WebVitalsTracker";
 import { CallAnalytics } from "@/components/analytics/CallAnalytics";
 import { SITE_CONFIG } from "@/lib/constants";
 import { siteWideGraphSchema } from "@/lib/schema";
+import { RevealOnScroll } from "@/components/ui/RevealOnScroll";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -100,6 +101,7 @@ export default function RootLayout({
         <Footer />
         <FloatingCTA />
         <CallAnalytics />
+        <RevealOnScroll />
       </body>
     </html>
   );

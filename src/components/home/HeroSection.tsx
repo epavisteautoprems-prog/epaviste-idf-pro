@@ -7,7 +7,7 @@ export function HeroSection() {
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-[#0D2136] via-[#123049] to-primary text-white">
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pb-14 pt-10 md:grid-cols-[1.1fr_1fr] md:pb-20 md:pt-16">
-        <div>
+        <div className="animate-fade-up">
           <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold ring-1 ring-white/15 md:text-sm">
             <span className="h-2 w-2 rounded-full bg-accent-light" aria-hidden />
             Enlèvement gratuit · Agréé Préfecture
@@ -25,7 +25,7 @@ export function HeroSection() {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
               href={SITE_CONFIG.phoneHref}
-              className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-secondary px-7 py-4 text-lg font-bold text-white shadow-lg shadow-black/25 transition hover:bg-secondary-dark"
+              className="btn-shine inline-flex items-center justify-center gap-2.5 rounded-xl bg-secondary px-7 py-4 text-lg font-bold text-white shadow-lg shadow-black/25 transition hover:-translate-y-0.5 hover:bg-secondary-dark"
             >
               <PhoneIcon size={22} />
               <span className="whitespace-nowrap">Appeler le {SITE_CONFIG.phone}</span>
@@ -58,7 +58,7 @@ export function HeroSection() {
           </ul>
         </div>
 
-        <div className="relative">
+        <div className="relative animate-fade-up delay-200">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-2xl ring-1 ring-white/15">
             <Image
               src="/realisations/enlevement-mazda-cx5-accidentee.webp"
@@ -67,7 +67,7 @@ export function HeroSection() {
               priority
               fetchPriority="high"
               sizes="(min-width: 768px) 45vw, 100vw"
-              className="object-cover"
+              className="animate-kenburns object-cover"
             />
           </div>
           <p className="absolute bottom-3 left-3 rounded-full bg-black/60 px-3 py-1 text-xs font-medium backdrop-blur">
