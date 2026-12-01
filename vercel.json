@@ -29,15 +29,569 @@
   ],
   "redirects": [
     {
-      "source": "/www/(.*)",
-      "destination": "/$1",
-      "permanent": true
-    }
-  ],
-  "crons": [
+      "source": "/",
+      "destination": "https://monepaviste.com/",
+      "statusCode": 301
+    },
     {
-      "path": "/api/indexnow",
-      "schedule": "15 6 * * *"
+      "source": "/enlevement-epave-gratuit",
+      "destination": "https://monepaviste.com/enlevement-epave",
+      "statusCode": 301
+    },
+    {
+      "source": "/rachat-epave",
+      "destination": "https://monepaviste.com/rachat-epave",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-agree",
+      "destination": "https://monepaviste.com/blog/epaviste-agree-pourquoi",
+      "statusCode": 301
+    },
+    {
+      "source": "/vehicule-hors-usage",
+      "destination": "https://monepaviste.com/enlevement-epave",
+      "statusCode": 301
+    },
+    {
+      "source": "/certificat-destruction",
+      "destination": "https://monepaviste.com/blog/certificat-de-destruction-vhu",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact",
+      "destination": "https://monepaviste.com/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq",
+      "destination": "https://monepaviste.com/faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "destination": "https://monepaviste.com/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/a-propos",
+      "destination": "https://monepaviste.com/temoignages",
+      "statusCode": 301
+    },
+    {
+      "source": "/mentions-legales",
+      "destination": "https://monepaviste.com/politique-confidentialite",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-paris",
+      "destination": "https://monepaviste.com/enlevement-epave/paris",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/certificat-destruction-vhu",
+      "destination": "https://monepaviste.com/blog/certificat-de-destruction-vhu",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/enlevement-epave-ile-de-france",
+      "destination": "https://monepaviste.com/blog/enlevement-epave-gratuit-ile-de-france",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/enlevement-gratuit-ou-rachat-epave",
+      "destination": "https://monepaviste.com/rachat-epave",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vendre-voiture-accidentee-idf",
+      "destination": "https://monepaviste.com/blog/vendre-voiture-en-panne-ou-accidentee",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/epaviste-agree-vs-non-agree",
+      "destination": "https://monepaviste.com/blog/epaviste-agree-pourquoi",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/demarches-administratives-cession-epave",
+      "destination": "https://monepaviste.com/blog/documents-enlevement-epave",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/epave-sans-carte-grise",
+      "destination": "https://monepaviste.com/blog/documents-enlevement-epave",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/certificat-non-gage-epave-idf",
+      "destination": "https://monepaviste.com/blog/documents-enlevement-epave",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/epave-voiture-definition-que-faire",
+      "destination": "https://monepaviste.com/enlevement-epave",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/voiture-fin-de-vie-que-faire",
+      "destination": "https://monepaviste.com/enlevement-epave",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/rachat-epave-utilitaire-societe-idf",
+      "destination": "https://monepaviste.com/rachat-epave",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-paris-75",
+      "destination": "https://monepaviste.com/enlevement-epave/paris",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-seine-et-marne-77",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-et-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-yvelines-78",
+      "destination": "https://monepaviste.com/enlevement-epave/yvelines",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-essonne-91",
+      "destination": "https://monepaviste.com/enlevement-epave/essonne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-hauts-de-seine-92",
+      "destination": "https://monepaviste.com/enlevement-epave/hauts-de-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-seine-saint-denis-93",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-saint-denis",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-val-de-marne-94",
+      "destination": "https://monepaviste.com/enlevement-epave/val-de-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-val-d-oise-95",
+      "destination": "https://monepaviste.com/enlevement-epave/val-d-oise",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-boulogne-billancourt",
+      "destination": "https://monepaviste.com/enlevement-epave/boulogne-billancourt",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-saint-denis",
+      "destination": "https://monepaviste.com/enlevement-epave/saint-denis",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-argenteuil",
+      "destination": "https://monepaviste.com/enlevement-epave/argenteuil",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-montreuil",
+      "destination": "https://monepaviste.com/enlevement-epave/montreuil",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-versailles",
+      "destination": "https://monepaviste.com/enlevement-epave/versailles",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-nanterre",
+      "destination": "https://monepaviste.com/enlevement-epave/nanterre",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-vitry-sur-seine",
+      "destination": "https://monepaviste.com/enlevement-epave/vitry-sur-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-creteil",
+      "destination": "https://monepaviste.com/enlevement-epave/creteil",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-asnieres-sur-seine",
+      "destination": "https://monepaviste.com/enlevement-epave/asnieres-sur-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-chelles",
+      "destination": "https://monepaviste.com/enlevement-epave/chelles",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-melun",
+      "destination": "https://monepaviste.com/enlevement-epave/melun",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-meaux",
+      "destination": "https://monepaviste.com/enlevement-epave/meaux",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-mantes-la-jolie",
+      "destination": "https://monepaviste.com/enlevement-epave/mantes-la-jolie",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-saint-germain-en-laye",
+      "destination": "https://monepaviste.com/enlevement-epave/saint-germain-en-laye",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-poissy",
+      "destination": "https://monepaviste.com/enlevement-epave/poissy",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-corbeil-essonnes",
+      "destination": "https://monepaviste.com/enlevement-epave/corbeil-essonnes",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-evry-courcouronnes",
+      "destination": "https://monepaviste.com/enlevement-epave/evry-courcouronnes",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-palaiseau",
+      "destination": "https://monepaviste.com/enlevement-epave/palaiseau",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-levallois-perret",
+      "destination": "https://monepaviste.com/enlevement-epave/hauts-de-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-neuilly-sur-seine",
+      "destination": "https://monepaviste.com/enlevement-epave/hauts-de-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-colombes",
+      "destination": "https://monepaviste.com/enlevement-epave/colombes",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-aubervilliers",
+      "destination": "https://monepaviste.com/enlevement-epave/aubervilliers",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-pantin",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-saint-denis",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-aulnay-sous-bois",
+      "destination": "https://monepaviste.com/enlevement-epave/aulnay-sous-bois",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-ivry-sur-seine",
+      "destination": "https://monepaviste.com/enlevement-epave/ivry-sur-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-villejuif",
+      "destination": "https://monepaviste.com/enlevement-epave/val-de-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-champigny-sur-marne",
+      "destination": "https://monepaviste.com/enlevement-epave/champigny-sur-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-cergy",
+      "destination": "https://monepaviste.com/enlevement-epave/cergy",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-sarcelles",
+      "destination": "https://monepaviste.com/enlevement-epave/sarcelles",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-torcy",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-et-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-noisiel",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-et-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-lagny-sur-marne",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-et-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-pontault-combault",
+      "destination": "https://monepaviste.com/enlevement-epave/pontault-combault",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-sartrouville",
+      "destination": "https://monepaviste.com/enlevement-epave/sartrouville",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-conflans-sainte-honorine",
+      "destination": "https://monepaviste.com/enlevement-epave/yvelines",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-les-mureaux",
+      "destination": "https://monepaviste.com/enlevement-epave/yvelines",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-trappes",
+      "destination": "https://monepaviste.com/enlevement-epave/yvelines",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-massy",
+      "destination": "https://monepaviste.com/enlevement-epave/massy",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-longjumeau",
+      "destination": "https://monepaviste.com/enlevement-epave/essonne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-juvisy-sur-orge",
+      "destination": "https://monepaviste.com/enlevement-epave/essonne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-ris-orangis",
+      "destination": "https://monepaviste.com/enlevement-epave/essonne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-issy-les-moulineaux",
+      "destination": "https://monepaviste.com/enlevement-epave/hauts-de-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-clichy",
+      "destination": "https://monepaviste.com/enlevement-epave/hauts-de-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-puteaux",
+      "destination": "https://monepaviste.com/enlevement-epave/hauts-de-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-rueil-malmaison",
+      "destination": "https://monepaviste.com/enlevement-epave/hauts-de-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-bobigny",
+      "destination": "https://monepaviste.com/enlevement-epave/bobigny",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-drancy",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-saint-denis",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-rosny-sous-bois",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-saint-denis",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-neuilly-plaisance",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-saint-denis",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-noisy-le-sec",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-saint-denis",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-maisons-alfort",
+      "destination": "https://monepaviste.com/enlevement-epave/maisons-alfort",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-alfortville",
+      "destination": "https://monepaviste.com/enlevement-epave/val-de-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-vincennes",
+      "destination": "https://monepaviste.com/enlevement-epave/val-de-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-nogent-sur-marne",
+      "destination": "https://monepaviste.com/enlevement-epave/val-de-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-ermont",
+      "destination": "https://monepaviste.com/enlevement-epave/val-d-oise",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-gonesse",
+      "destination": "https://monepaviste.com/enlevement-epave/val-d-oise",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-pontoise",
+      "destination": "https://monepaviste.com/enlevement-epave/pontoise",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-garges-les-gonesse",
+      "destination": "https://monepaviste.com/enlevement-epave/garges-les-gonesse",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-fontainebleau",
+      "destination": "https://monepaviste.com/enlevement-epave/fontainebleau",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-provins",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-et-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-dammarie-les-lys",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-et-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-bussy-saint-georges",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-et-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-guyancourt",
+      "destination": "https://monepaviste.com/enlevement-epave/yvelines",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-velizy-villacoublay",
+      "destination": "https://monepaviste.com/enlevement-epave/yvelines",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-etampes",
+      "destination": "https://monepaviste.com/enlevement-epave/essonne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-les-ulis",
+      "destination": "https://monepaviste.com/enlevement-epave/essonne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-viry-chatillon",
+      "destination": "https://monepaviste.com/enlevement-epave/essonne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-courbevoie",
+      "destination": "https://monepaviste.com/enlevement-epave/courbevoie",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-suresnes",
+      "destination": "https://monepaviste.com/enlevement-epave/hauts-de-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-antony",
+      "destination": "https://monepaviste.com/enlevement-epave/hauts-de-seine",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-villepinte",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-saint-denis",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-bondy",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-saint-denis",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-bagnolet",
+      "destination": "https://monepaviste.com/enlevement-epave/seine-saint-denis",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-charenton-le-pont",
+      "destination": "https://monepaviste.com/enlevement-epave/val-de-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-joinville-le-pont",
+      "destination": "https://monepaviste.com/enlevement-epave/val-de-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-choisy-le-roi",
+      "destination": "https://monepaviste.com/enlevement-epave/val-de-marne",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-franconville",
+      "destination": "https://monepaviste.com/enlevement-epave/val-d-oise",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-bezons",
+      "destination": "https://monepaviste.com/enlevement-epave/val-d-oise",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-taverny",
+      "destination": "https://monepaviste.com/enlevement-epave/val-d-oise",
+      "statusCode": 301
+    },
+    {
+      "source": "/epaviste-herblay-sur-seine",
+      "destination": "https://monepaviste.com/enlevement-epave/val-d-oise",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/:slug*",
+      "destination": "https://monepaviste.com/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/((?!robots\\.txt$|sitemap\\.xml$|api/|_next/|google[^/]*\\.html$|[^/]+\\.(?:png|jpe?g|webp|avif|svg|ico|txt|xml|js|css)$).*)",
+      "destination": "https://monepaviste.com/",
+      "statusCode": 301
     }
   ]
 }
