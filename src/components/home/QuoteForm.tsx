@@ -63,6 +63,7 @@ export function QuoteForm({ defaultPostal = "" }: { defaultPostal?: string }) {
         setError(data.message ?? "Une erreur est survenue.");
         return;
       }
+      (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.("event", "generate_lead", { method: "formulaire", page_path: window.location.pathname });
       setSuccess(true);
     } catch {
       setError("Réseau indisponible. Réessayez.");

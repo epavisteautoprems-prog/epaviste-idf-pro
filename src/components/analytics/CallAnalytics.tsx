@@ -54,10 +54,20 @@ export function CallAnalytics() {
     const onClick = (e: MouseEvent) => {
       const a = (e.target as Element | null)?.closest?.("a[href^='tel:']");
       if (!a) return;
+      // Emplacement du bouton : permet de savoir quels appels à l'action convertissent le mieux.
+      const zone = a.closest("[data-cta]")?.getAttribute("data-cta")
+        ?? (a.closest("header") ? "en-tete"
+          : a.closest("footer") ? "pied-de-page"
+          : a.closest(".fixed") ? "bouton-flottant"
+          : a.closest("main section:first-of-type") ? "haut-de-page"
+          : "contenu");
       gtag("event", "click_tel", {
         page_path: window.location.pathname,
         link_text: (a.textContent ?? "").trim().slice(0, 60),
+        cta_location: zone,
       });
+      // Événement de conversion distinct, à marquer comme « événement clé » dans GA4.
+      gtag("event", "generate_lead", { method: "telephone", cta_location: zone, page_path: window.location.pathname });
     };
     document.addEventListener("click", onClick, { capture: true });
     return () => document.removeEventListener("click", onClick, { capture: true });
